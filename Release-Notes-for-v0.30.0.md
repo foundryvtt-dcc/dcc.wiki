@@ -1,6 +1,6 @@
 - Added a link from the Welcome Chat Card to the User Guide's table of contents
 
-![Spell](https://imgur.com/ywmJttw.gif)
+![Spell](images/spell.gif)
 
 - Added a Roll Modifier dialog to allow adjustments to rolls
   - Accessed by Ctrl+Clicking any appropriate rollable (this behaviour can be inverted in the Settings to enable it by default)
