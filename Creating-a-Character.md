@@ -25,6 +25,7 @@ In **Equipment**, you can create weapons, armor, etc., or you can drag them from
 ## Weapons
 Click **Add** to add a Melee Weapon. In here you can name the weapon, add the + to hit, the damage, and any notes for your weapon.
 
+[[/images/new_weapon.png|New Weapon]]
 
 The pencil icon gives you some more details.
 
