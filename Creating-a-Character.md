@@ -12,13 +12,11 @@ Name your character, make sure **Player** is selected as **Type**, and click **C
 
 [[/images/sheet_config.png|Sheet Config]]
 
-
-Click Sheet. Choose your class from the drop down. I chose Warrior.
-
+Click **Sheet**. Choose your class from the drop down. I chose Wizard.
 
 Now you can start entering stats into the boxes. The Character tab is fairly straightforward. To enable “Max values” for your abilities (i.e. before stat loss, spellburn, or luck spend) you can check the Show Max Abilities checkbox in the Config menu for a character.
 
- 
+[[/images/class_sheet.png|Class Sheet]]
 
 Equipment
 
