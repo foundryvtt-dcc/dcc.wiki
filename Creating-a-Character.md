@@ -32,23 +32,21 @@ The pencil icon gives you some more details.
 
 You can check the box for **Two-Handed**, **Backstab**, and set the damage for a backstab. Thieves are given an extra button next to their weapons for backstabs, these use the backstab damage if backstab is checked on the weapon and automatically crit.
 
-
-Ranged weapons work basically the same way, but are sorted into their own section of the inventory and the sheet shows their range instead of the summary.
-
+**Ranged** weapons work basically the same way, but are sorted into their own section of the inventory and the sheet shows their range instead of the summary.
 
 You can also add the value before the summary and description.
-
 
 The config option at the top of the sheet allows overriding the action die used for this weapon. By default the owner’s action die is used.
 
 
-For a Warrior you can also set some options in the class tab. Critical Threat Range will make you crit on 19s, or 18s, or whatever you set it to. Lucky Weapon is not automated, it’s just a notes field.
+For a Warrior you can also set some options in the class tab. **Critical Threat Range** will make you crit on 19s, or 18s, or whatever you set it to. **Lucky Weapon** is not automated, it’s just a notes field.
 
 
 
-Armor
+## Armor
+[[/images/new_armor.png|New Armor]]
 
-Armor can be entered the same way. You can click the pencil next to it to enter the details. 
+**Armor** can be entered the same way. You can click the pencil next to it to enter the details. 
 
 The checkbox next to an armor item can be unticked to unequip it. This will remove it from consideration for AC and fumble calculations.
 
