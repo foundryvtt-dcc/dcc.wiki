@@ -1,6 +1,4 @@
-# Mighty Deeds
-
-To use Mighty Deeds, set Roll Attack Bonus in the Config menu off your sheet. (see right)
+To use **Mighty Deeds**, set **Roll Attack Bonus** in the **Config** menu off your sheet. (see right)
 
 Make sure to have Roll Attack Bonus filled in on the Character tab with your deed die.
 
