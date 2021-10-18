@@ -8,5 +8,8 @@ You can then use +@ab in your to hit and damage fields on your equipment - that 
 
 You then need to roll your Mighty Deed before each attack (by clicking Deed Roll), and the attack will then automatically include it as a bonus to hit and damage.
 
+[[images/mighty_deed_roll.png|Mighty Deed Roll]]
+
+To roll your Mighty Deed fresh with every attack roll, you can change **Attack Bonus Mode** to Roll Per Attack in your sheet config.
 
  
