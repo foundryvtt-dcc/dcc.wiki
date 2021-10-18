@@ -6,12 +6,11 @@ Click the **Actors** Directory icon in the top right, it looks like 3 people.
 
 [[/images/create_character.png|Creating a Character]]
 
+Click **Create Actor**.
 
+Name your character, make sure **Player** is selected as **Type**, and click **Create New Actor**.
 
-Click Create Actor.
-
-
-Name your character, make sure Player is selected as Type, and click Create New Actor.
+[[/images/sheet_config.png|Sheet Config]]
 
 
 Click Sheet. Choose your class from the drop down. I chose Warrior.
