@@ -1,6 +1,6 @@
-Clicking Config on the top bar of a character sheet will allow you to configure some advanced settings:
+Clicking **Config** on the top bar of a character sheet will allow you to configure some advanced settings:
 
-
+[[images/advanced_sheet_config.png|Advanced Sheet Config]]
 
 Roll Attack Bonus is for Mighty Deeds. Clicking it enables the Deed button on the equipment sheet.
 
