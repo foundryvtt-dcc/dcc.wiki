@@ -2,7 +2,7 @@ To use **Mighty Deeds**, set **Roll Attack Bonus** to **Manual Roll** in the **C
 
 [[images/mighty_deeds_setting.png|Mighty Deeds]]
 
-Make sure to have Roll Attack Bonus filled in on the Character tab with your deed die.
+Make sure to have **Roll Attack Bonus** filled in on the Character tab with your deed die.
 
 You can then use +@ab in your to hit and damage fields on your equipment - that will insert the value of whatever you last rolled for your Mighty Deed.  (see below)
 
