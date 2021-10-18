@@ -30,7 +30,7 @@ Click **Add** to add a Melee Weapon. In here you can name the weapon, add the + 
 The pencil icon gives you some more details.
 
 
-You can check the box for Two-Handed, Backstab, and set the damage for a backstab. Thieves are given an extra button next to their weapons for backstabs, these use the backstab damage if backstab is checked on the weapon and automatically crit.
+You can check the box for **Two-Handed**, **Backstab**, and set the damage for a backstab. Thieves are given an extra button next to their weapons for backstabs, these use the backstab damage if backstab is checked on the weapon and automatically crit.
 
 
 Ranged weapons work basically the same way, but are sorted into their own section of the inventory and the sheet shows their range instead of the summary.
