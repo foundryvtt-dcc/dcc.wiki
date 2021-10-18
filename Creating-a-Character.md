@@ -18,12 +18,12 @@ Now you can start entering stats into the boxes. The **Character** tab is fairly
 
 [[/images/class_sheet.png|Class Sheet]]
 
-**Equipment**
+## Equipment
 
 In **Equipment**, you can create weapons, armor, etc., or you can drag them from your compendium.
 
-Weapons
-Click Add to add a Melee Weapon. In here you can name the weapon, add the + to hit, the damage, and any notes for your weapon.
+## Weapons
+Click **Add** to add a Melee Weapon. In here you can name the weapon, add the + to hit, the damage, and any notes for your weapon.
 
 
 The pencil icon gives you some more details.
