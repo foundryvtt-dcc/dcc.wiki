@@ -1,5 +1,6 @@
 ## Characters
 * [[Creating a Character]]
+* [[Importing a Character]]
 * [[Advanced Character Settings]]
 * [[Mighty Deeds]]
 * [[Cleric]]
