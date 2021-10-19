@@ -9,7 +9,7 @@ This Android will use Table III:
 
 [[images/monster_crit_selection.png|Monster Critical Hit]]
 
-As long as you set these settings correctly in System Settings (the gear icon in the top right) this monster will automatically roll crits.
+As long as you set these settings correctly in System Settings (the gear icon in the top right) this monster will automatically roll crits. By default, the correct setting is - for each drop down.
 
 [[images/system_crits.png|System Settings]]
 
