@@ -7,7 +7,7 @@ Then when you reference a crit table (in the character or NPC’s sheet) it will
 
 This Android will use Table III:
 
-[[images/monster_crit_selection|Monster Critical Hit]]
+[[images/monster_crit_selection.png|Monster Critical Hit]]
 
 As long as you set these settings correctly in System Settings (the gear icon in the top right) this monster will automatically roll crits.
 
