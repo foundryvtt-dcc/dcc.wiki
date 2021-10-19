@@ -20,8 +20,9 @@
 ## Imports
 * [[Creating/Importing an NPC]]
 * [[Importing a DCC Table]]
+## Combat
+* [[Applying Damage]]
 ## Usage
-* [[Right Click Damage and Healing]]
 * [[System Settings]]
 * [[Save Time - Get the Core Book Module]]
 * [[Using a Published Adventure Module]]
