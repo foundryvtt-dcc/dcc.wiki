@@ -36,7 +36,7 @@ Unchecking the **Melee** checkbox indicates **Ranged** weapon which will be sort
 
 Fields are provided to set the value of the weapon in Platinum, Electrum, Gold, Silver, and Copper pieces.
 
-The config option at the top of the sheet provides access to further customisation overriding the action die and crit range used for this weapon. By default the owner’s action die and crit range are used.
+The config option at the top of the sheet provides access to further customization overriding the action die and crit range used for this weapon. By default the owner’s action die and crit range are used.
 
 
 For a Warrior you can also set some options in the class tab. **Critical Threat Range** will make you crit on 19s, or 18s, or whatever you set it to. **Lucky Weapon** is not automated, it’s just a notes field.
