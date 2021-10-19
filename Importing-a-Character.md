@@ -1,4 +1,4 @@
-1. In the **Actors** tab, click **Import Actor(s)** to import zero level or upper level characters.
+1. In the **Actors** tab (three people icon in the upper right in Foundry), click **Import Actor(s)** (at the bottom of the tab) to import zero level or upper level characters.
   [[images/import_actors.png|Import Actor]]
 2. If you already have stat blocks (e.g. from a published module), then paste in that stat block.  Include the final "period" (.) character, and click "Import Actor(s)".  You are done!
 3. If you'd like to generate characters, click on one of the Purple sorcerer links.  Choose your preferred options, and use the "**JSON List**" or "**Plain Text**" or "**Upper Level Text**" Style/Format. 
