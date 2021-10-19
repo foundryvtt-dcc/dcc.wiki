@@ -1,6 +1,6 @@
 In the **Actors** tab, click **Import Actor(s)** to import zero level or upper level characters.
 
-[[images/import_actor.png|Import Actor]]
+[[images/import_actors.png|Import Actor]]
 
 The actors will be created and the data will be automatically entered into your character sheet. If you select a folder the actors will automatically be added to the folder.
 
