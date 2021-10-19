@@ -22,6 +22,7 @@
 * [[Importing a DCC Table]]
 ## Combat
 * [[Applying Damage]]
+* [[Modifying Rolls with Ctrl/Command Click]]
 ## Usage
 * [[System Settings]]
 * [[Save Time - Get the Core Book Module]]
