@@ -1,4 +1,4 @@
-# Creating/Importing a player character
+# Creating a player character
 
 To create a character, log into FoundryVTT. 
  
