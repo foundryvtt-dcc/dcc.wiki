@@ -43,7 +43,7 @@ Under **Title**, name the table the name of the Spell. In **Table Description**,
 `<strong>Corruption:</strong>  @Compendium[world.COMPENDIUM NAME.SPELLNAME Corruption]`
 
 
-You need to edit the highlighted fields to match your spell. Paste the table into the Table Data box and hit Generate.
+You need to edit the fields to match your spell. Paste the table into the Table Data box and hit Generate.
 
 
 
