@@ -4,42 +4,42 @@ You can create Rollable Tables for Spells, Spell Manifestations, Spell Corruptio
 Under Title, name the table the name of the Spell. In Table Description, you can copy/paste this code if you want to have a nice display in the chat window when you cast a spell:
 
 
-<h1>SPELL NAME</h1>
+`<h1>SPELL NAME</h1>`
 
-<p><strong>Level:</strong> LEVEL </p>
+`<p><strong>Level:</strong> LEVEL </p>`
 
-<p><strong>Range:</strong> RANGE </p>
+`<p><strong>Range:</strong> RANGE </p>`
 
-<p><strong>Duration:</strong> DURATION </p>
+`<p><strong>Duration:</strong> DURATION </p>`
 
-<p><strong>Casting Time:</strong> CASTING TIME </p>
+`<p><strong>Casting Time:</strong> CASTING TIME </p>`
 
-<p><strong>Save:</strong> SAVE </p>
+`<p><strong>Save:</strong> SAVE </p>`
 
-<p><strong>Page:</strong> PAGE # </p>
+`<p><strong>Page:</strong> PAGE # </p>`
 
 
-<p><br />SPELL FLAVOR TEXT
+`<p><br />SPELL FLAVOR TEXT`
 
-</p>
+`</p>`
 
-<br>
+`<br>`
 
-<br>
+`<br>`
 
-<strong>Manifestation:</strong>  @Compendium[world.COMPENDIUM NAME.SPELLNAME Manifestation]
+`<strong>Manifestation:</strong>  @Compendium[world.COMPENDIUM NAME.SPELLNAME Manifestation]`
 
-<br>
+`<br>`
 
-<br>
+`<br>`
 
-<strong>Misfire:</strong>  @Compendium[world.COMPENDIUM NAME.SPELLNAME Misfire]
+`<strong>Misfire:</strong>  @Compendium[world.COMPENDIUM NAME.SPELLNAME Misfire]`
 
-<br>
+`<br>`
 
-<br>
+`<br>`
 
-<strong>Corruption:</strong>  @Compendium[world.COMPENDIUM NAME.SPELLNAME Corruption]
+`<strong>Corruption:</strong>  @Compendium[world.COMPENDIUM NAME.SPELLNAME Corruption]`
 
 
 You need to edit the highlighted fields to match your spell. Paste the table into the Table Data box and hit Generate.
