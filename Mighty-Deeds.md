@@ -6,6 +6,8 @@ Make sure to have **Attack Bonus** on the Character tab set to the character's d
 
 You can then use +@ab in your to hit and damage fields on your equipment - this will insert the value of whatever you last rolled for your Mighty Deed.  (see below)
 
+[[images/weapon_mighty_deed.png|Weapon Mighty Deed]]
+
 You then need to roll your Mighty Deed before each attack (by clicking Deed Roll), and the attack will then automatically include it as a bonus to hit and damage.
 
 [[images/mighty_deed_roll.png|Mighty Deed Roll]]
