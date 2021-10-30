@@ -23,5 +23,6 @@ You can reference any attribute of an actor with its full path (e.g. data.abliti
         @cl: Current Level - alternate alias (data.details.level.value)
 
 For Player type actors only:
+
         @xp: Current XP (data.details.xp.value)
         @ab: Attack Bonus or last Deed Die roll (data.details.attackBonus if Attack Bonus Mode is 'Flat' otherwise data.details.lastRolledAttackBonus)
