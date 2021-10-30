@@ -7,7 +7,7 @@
 * [[Dwarf]]
 * [[Halfling]]
 * [[Wizard]]
-* [[Infravision & Torches]]
+* [[Infravision and Torches]]
 ## Equipment
 * [[Creating Items]]
 ## Spells
