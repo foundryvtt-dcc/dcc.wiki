@@ -4,4 +4,4 @@ You can modify rolls on the fly by CTRL (PC) or Command (MAC) clicking a roll. T
 
 You can even use Spellburn with spells, and they will reduce physical stats.
 
-![Spellburn](images/spellburn.jpg)
+[[images/spellburn.jpg|Spellburn]]
