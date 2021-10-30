@@ -1,23 +1,27 @@
-You can use aliases in any roll on your sheet to reference attributes. To use an alias, type @alias in the text box for the roll. For example, to roll an attack roll, you can type +@ab+@str+1
+You can use variables in any roll on your sheet or chat to reference attributes of the actor or selected token. To use a variable, type @variable in the text box for the relevant roll.
 
-This rolls your attack bonus, plus your strength, plus 1.
+For example, to setup a melee attack roll, you can enter '+@ab+@str+1'. This adds attack bonus, plus your strength, plus 1 to the roll.
 
-List of aliases:
+You can reference any attribute of an actor with its full path (e.g. data.ablities.int.mod), but the system provides some aliases for quick access to common attributes:
 
-        str: data.abilities.str.mod
-        agi: data.abilities.agl.mod
-        agl: data.abilities.agl.mod
-        sta: data.abilities.sta.mod
-        per: data.abilities.per.mod
-        int: data.abilities.int.mod
-        lck: data.abilities.lck.mod
-        ref: data.saves.ref.value
-        frt: data.saves.frt.value
-        wil: data.saves.wil.value
-        ac: data.attributes.ac.value
-        check: data.attributes.ac.checkPenalty
-        speed: data.attributes.speed.value
-        hp: data.attributes.hp.value
-        maxhp: data.attributes.hp.max
-        level: data.details.level.value
-        cl: data.details.level.value
+        @str: Strength Modifier (data.abilities.str.mod)
+        @agi: Agility Modifier (data.abilities.agl.mod)
+        @agl: Agility Modifier - alternate alias (data.abilities.agl.mod)
+        @sta: Stamina Modifier (data.abilities.sta.mod)
+        @per: Personality Modifier (data.abilities.per.mod)
+        @int: Intelligence Modifier (data.abilities.int.mod)
+        @lck: Luck Modidifer (data.abilities.lck.mod)
+        @ref: Reflex Save (data.abilities.ref.value)
+        @frt: Fortitude Save (data.saves.frt.value)
+        @wil: Will Save (data.saves.wil.value)
+        @ac: Armor Class (data.attributes.ac.value)
+        @check: Armor Check Penalty (data.attributes.ac.checkPenalty)
+        @speed: Speed (data.attributes.speed.value)
+        @hp: Current Hit Points (data.attributes.hp.value)
+        @maxhp: Maximum Hit Points (data.attributes.hp.max)
+        @level: Current Level (data.details.level.value)
+        @cl: Current Level - alternate alias (data.details.level.value)
+
+For Player type actors only:
+        @xp: Current XP (data.details.xp.value)
+        @ab: Attack Bonus or last Deed Die roll (data.details.attackBonus if Attack Bonus Mode is 'Flat' otherwise data.details.lastRolledAttackBonus)
