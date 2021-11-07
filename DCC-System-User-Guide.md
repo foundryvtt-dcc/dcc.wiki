@@ -27,4 +27,4 @@
 * [[System Settings]]
 * [[Save Time - Get the Core Book Module]]
 * [[Using a Published Adventure Module]]
-* [[Using variables for rolls]]
+* [[Using aliases for rolls]]
