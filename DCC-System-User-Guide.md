@@ -29,3 +29,8 @@
 * [[Using a Published Adventure Module]]
 * [[Using aliases for rolls]]
 * [[Dragging rollable items to the macro bar]]
+## Adventure Import
+* Exporting the maps from a PDF
+* Creating tokens
+* Creating scenes
+* Importing monsters
