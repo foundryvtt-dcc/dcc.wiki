@@ -1,5 +1,5 @@
 ## Fleeting Luck Overview
-Enable Fleeting Luck through System Settings -> Enable Fleeting Luck. It is a checkbox near the bottom. Fleeting Luck works on a per+**player** basis, not per-actor. So if a player has multiple actors, they will still only have one "stack" of Fleeting Luck. The player avatar in the dialog is based on the user's avatar, clicking it will open the User Configuration dialog to allow quickly setting it.
+Enable Fleeting Luck through System Settings -> Enable Fleeting Luck. It is a checkbox near the bottom. Fleeting Luck works on a per-**player** basis, not per-actor. So if a player has multiple actors, they will still only have one "stack" of Fleeting Luck. The player avatar in the dialog is based on the user's avatar, clicking it will open the User Configuration dialog to allow quickly setting it.
 
 Fleeting luck is implemented in the DCC system through an icon on the Token Controls bar. Click the scales icon to open the Fleeting Luck dialog.
 
