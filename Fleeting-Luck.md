@@ -9,4 +9,7 @@ Fleeting Luck is automated to automatically clear all players' Fleeting Luck on 
 ## Fleeting Luck - Player
 ![](images/fleeting-luck-player.png)
 
+For the player, the dialog presents the number of fleeting luck each player has. The filter button in the top left changes from ALL players, or just the logged in player. Click the spend button to spend Fleeting Luck. You will get a dialog allowing you to choose how much Fleeting Luck to spend. Spending Fleeting Luck will send a chat message with the player and how much Fleeting Luck they spent.
+
 ## Fleeting Luck - Judge
+![](images/fleeting-luck-judge.png)
