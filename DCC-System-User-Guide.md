@@ -29,6 +29,7 @@
 * [[Using a Published Adventure Module]]
 * [[Using aliases for rolls]]
 * [[Dragging rollable items to the macro bar]]
+* [[Fleeting Luck]]
 ## Adventure Import
 * [[Exporting the maps from a PDF]]
 * [[Creating tokens]]
