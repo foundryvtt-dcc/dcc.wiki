@@ -9,4 +9,4 @@ This will add a dropdown for you on the main page of the character sheet.
 
 [[images/action_dice_selection.png|Action Dice Selection]]
 
-
+To roll with a different Action Die (e.g. 1d16), Command or Ctrl Click the die icon on your sheet and you will get a roll dialog.
