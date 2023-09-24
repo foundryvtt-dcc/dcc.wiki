@@ -1,4 +1,4 @@
-You can create **Rollable Tables** for Spells, Spell Manifestations, Spell Corruption, and Spell Misfires  so that you can roll Spell results from your character sheet. Click **New EasyTable** from the **Rollable Tables** tab.
+You can create **Rollable Tables** for Spells, Spell Manifestations, Spell Corruption, and Spell Misfires  so that you can roll Spell results from your character sheet. Click **Create Rollable Table** from the **Rollable Tables** tab.
 
 [[images/spell_table.png|Spell Table]]
 
