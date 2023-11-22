@@ -6,6 +6,7 @@
 * [[Cleric]]
 * [[Dwarf]]
 * [[Halfling]]
+* [[Thief]]
 * [[Wizard]]
 * [[Infravision and Torches]]
 ## Equipment
