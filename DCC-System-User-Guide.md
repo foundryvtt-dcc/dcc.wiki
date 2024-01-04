@@ -20,6 +20,7 @@
 * [[Critical Hits]]
 ## Imports
 * [[Creating/Importing an NPC]]
+* [[Importing-a-Character]]
 * [[Importing a DCC Table]]
 ## Combat
 * [[Applying Damage]]
