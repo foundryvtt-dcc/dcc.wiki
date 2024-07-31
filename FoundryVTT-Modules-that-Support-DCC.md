@@ -1,6 +1,7 @@
 Here is a list of FoundryVTT modules that support DCC!
 
 * [Token Action HUD DCC](https://foundryvtt.com/packages/token-action-hud-dcc)
+* [Dice So Nice!](https://gitlab.com/riccisi/foundryvtt-dice-so-nice)
 * [DCC Quality of Life Improvements](https://github.com/tonyrobots/dcc-qol)
 * [Let me roll that for you](https://foundryvtt.com/packages/lmrtfy/) (coming soon)
 * [Roll New Character Stats](https://foundryvtt.com/packages/roll-new-character-stats)
