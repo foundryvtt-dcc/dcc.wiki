@@ -1,5 +1,5 @@
-[[DCC System User Guide]]
+[[FoundryVTT DCC System User Guide]]
 
-[[Release Notes for v0.33.0]]
+[[Installing-the-Paid-Foundry-Modules]]
 
 [[DCC System Testing Manual]]
