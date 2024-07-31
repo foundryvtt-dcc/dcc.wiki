@@ -9,6 +9,7 @@ Here is a list of FoundryVTT modules that support DCC!
 * [Hubris Sheets](https://foundryvtt.com/packages/dcc-hubris-classes)
 * [Actor Attribute List](https://github.com/mybigfriendjo/actor-attribute-list)
 * [Token Mold](https://github.com/BeardedGnome/token-mold/)
+* [DCC Brazilian Portuguese Translation](https://foundryvtt.com/packages/foundry-dcc-pt-br)
 * [DCC French Translation](https://github.com/theksi/foundry-dcc-fr)
 * [DCC German Translation](https://github.com/adotor/foundry-dcc-de)
 * [DCC Spanish Translation](https://github.com/rgarciacarmona/foundry-dcc-es/)
