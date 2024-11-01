@@ -19,7 +19,7 @@ Now you can start entering stats into the boxes. The **Character** tab is fairly
 
 Some boxes, such as attack bonuses, are calculated values that you can't change directly.
 
-[[/images/class_sheet.png|Class Sheet]]
+You can use the tabs along the top to add equipment, spells, or to adjust class-specific abilities.
 
 ## Equipment
 
