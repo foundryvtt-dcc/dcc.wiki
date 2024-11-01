@@ -10,7 +10,7 @@ Name your character, make sure **Player** is selected as **Type**, and click **C
 
 <img width="351" alt="image" src="https://github.com/user-attachments/assets/1e216dba-15d5-441f-954b-7c506eb4d492">
 
-[[/images/sheet_config.png|Sheet Config]]
+<img width="532" alt="image" src="https://github.com/user-attachments/assets/d868db73-af24-4125-bc44-5735a25643a7">
 
 Click **Sheet**. Choose your class from the drop down. I chose Wizard.
 
