@@ -8,7 +8,7 @@ Click **Create Actor**.
 
 Name your character, make sure **Player** is selected as **Type**, and click **Create New Actor**.
 
-<img width="373" alt="image" src="https://github.com/user-attachments/assets/a843c2d1-6e06-4910-bbd1-d1d2457ae92f">
+<img width="351" alt="image" src="https://github.com/user-attachments/assets/1e216dba-15d5-441f-954b-7c506eb4d492">
 
 [[/images/sheet_config.png|Sheet Config]]
 
