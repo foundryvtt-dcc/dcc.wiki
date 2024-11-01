@@ -10,11 +10,14 @@ Name your character, make sure **Player** is selected as **Type**, and click **C
 
 <img width="351" alt="image" src="https://github.com/user-attachments/assets/1e216dba-15d5-441f-954b-7c506eb4d492">
 
-<img width="532" alt="image" src="https://github.com/user-attachments/assets/d868db73-af24-4125-bc44-5735a25643a7">
-
 Click **Sheet**. Choose your class from the drop down. I chose Wizard.
 
+
+<img width="532" alt="image" src="https://github.com/user-attachments/assets/d868db73-af24-4125-bc44-5735a25643a7">
+
 Now you can start entering stats into the boxes. The **Character** tab is fairly straightforward. Each stat has a box for the current and maximum (or initial) value to allow tracking stat loss, spellburn, luck spend, etc.
+
+Some boxes, such as attack bonuses, are calculated values that you can't change directly.
 
 [[/images/class_sheet.png|Class Sheet]]
 
