@@ -8,6 +8,6 @@ Config is where you will set Action Dice. You can type a dice expression in here
 
 To roll with a different Action Die (e.g. 1d16), Command or Ctrl Click the die icon on your sheet and you will get a roll dialog:
 
-<img width="606" alt="image" src="https://user-images.githubusercontent.com/49695/223612903-e3f5b5ae-05de-45d8-a6d2-1ed8da7b3a2e.png">
+<img width="505" alt="image" src="https://github.com/user-attachments/assets/79c534c4-b44b-4fd1-831d-fe6ea62770a1">
 
 
