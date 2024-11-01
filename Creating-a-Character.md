@@ -28,26 +28,27 @@ In **Equipment**, you can create weapons, armor, etc., or you can drag them from
 ## Weapons
 Click **Add** to add a Melee Weapon. In here you can name the weapon, add the to hit, modifier, the damage it does, and any notes for your weapon.
 
-[[/images/new_weapon.png|New Weapon]]
+<img width="527" alt="image" src="https://github.com/user-attachments/assets/71248e32-5f5b-4797-bc02-0f614741561c">
 
-The pencil icon gives you some more details.
+You can configure a ton of stuff about weapons, but you can also leave most of it alone and let the system auto-configure things.
 
+The system currently has no ability to work with the level-up for characters, so as your character levels up, you will need to apply those bonuses manually.
 
-You can mark a weapon as **Two-Handed** with the relevant check box. Weapons that apply a higher damage during a **Backstab** should have the Backstab box checked and the backstab damage entered in the relevant box. Thieves (or character sheets with Backstab enabled) are given an extra button next to their weapons for backstabs, which use the extra backstab damage if enabled and automatically roll a crit.
+Thieves (or character sheets with Backstab enabled) are given an extra button next to their weapons for backstabs, which use the extra backstab damage if enabled and automatically roll a crit.
 
 Unchecking the **Melee** checkbox indicates **Ranged** weapon which will be sorted sorted into its own section of the inventory, and range field will be shown instead of the notes summary.
 
 Fields are provided to set the value of the weapon in Platinum, Electrum, Gold, Silver, and Copper pieces.
 
-The config option at the top of the sheet provides access to further customization overriding the action die and crit range used for this weapon. By default the owner’s action die and crit range are used.
+The `</> Config` option at the top of the sheet provides access to further customization, including disabling auto-calculations.
 
+For a Warrior you can also set some options in the class tab. **Critical Threat Range** will make you crit on 19s, or 18s, or whatever you set it to. 
 
-For a Warrior you can also set some options in the class tab. **Critical Threat Range** will make you crit on 19s, or 18s, or whatever you set it to. **Lucky Weapon** is not automated, it’s just a notes field.
-
+**Lucky Weapon** is not automated, it’s just a notes field.
 
 
 ## Armor
-[[/images/new_armor.png|New Armor]]
+<img width="474" alt="image" src="https://github.com/user-attachments/assets/929eb417-dd42-4019-be55-d66af264a3fe">
 
 **Armor** can be entered the same way. You can click the pencil next to it to enter the details. 
 
