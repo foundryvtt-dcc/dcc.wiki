@@ -2,13 +2,13 @@
 
 To create a character, log into FoundryVTT. 
  
-Click the **Actors** Directory icon in the top right, it looks like 3 people.
-
-[[/images/create_character.png|Creating a Character]]
+Click the **Actors** Directory icon in the top right, it looks like a person.
 
 Click **Create Actor**.
 
 Name your character, make sure **Player** is selected as **Type**, and click **Create New Actor**.
+
+<img width="373" alt="image" src="https://github.com/user-attachments/assets/a843c2d1-6e06-4910-bbd1-d1d2457ae92f">
 
 [[/images/sheet_config.png|Sheet Config]]
 
