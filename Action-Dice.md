@@ -3,7 +3,7 @@ Action Dice
 
 Config is where you will set Action Dice. You can type a dice expression in here (like 1d20, 2d20, or 1d20+1d20).
 
-<img width="383" alt="image" src="https://github.com/user-attachments/assets/2497c23d-b75f-4871-bb02-b8f89ca6f522">
+<img width="382" alt="image" src="https://github.com/user-attachments/assets/6e591e51-a39a-4153-87eb-cfd953b4e96f">
 
 
 To roll with a different Action Die (e.g. 1d16), Command or Ctrl Click the die icon on your sheet and you will get a roll dialog:
