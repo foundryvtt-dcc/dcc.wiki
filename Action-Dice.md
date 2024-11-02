@@ -1,9 +1,9 @@
 Action Dice
 
 
-Config is where you will set Action Dice. You can type a dice expression in here (like 1d20, 2d20, or 1d20+1d20).
+Config is where you will set Action Dice. You'll typically put a comma-separated list of action dice here for higher-level characters.  Like `1d20,1d16`.
 
-<img width="382" alt="image" src="https://github.com/user-attachments/assets/6e591e51-a39a-4153-87eb-cfd953b4e96f">
+<img width="383" alt="image" src="https://github.com/user-attachments/assets/6674f057-066d-4cc7-bcf4-15d32b08e9fa">
 
 
 To roll with a different Action Die (e.g. 1d16), Command or Ctrl Click the die icon on your sheet and you will get a roll dialog:
