@@ -5,9 +5,8 @@ You can add critical hit tables and put them in a compendium. That way you can a
 Then when you reference a crit table (in the character or NPC’s sheet) it will automatically be rolled on, as long as it meets that syntax, and as long as you have referenced your compendium in System Settings.
 
 
-This Android will use Table III:
-
-[[images/monster_crit_selection.png|Monster Critical Hit]]
+This Toad-Goyle will use Crit Table M:
+<img width="525" alt="image" src="https://github.com/user-attachments/assets/206cba84-d86a-4f70-85a4-a6c628cef68a">
 
 As long as you set these settings correctly in System Settings (the gear icon in the top right) this monster will automatically roll crits. By default, the correct setting is - for each drop down.
 
