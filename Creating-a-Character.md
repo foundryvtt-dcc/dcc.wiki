@@ -24,6 +24,7 @@ You can use the tabs along the top to add equipment, spells, or to adjust class-
 ## Equipment
 
 In **Equipment**, you can create weapons, armor, etc., or you can drag them from the Core Book compendium if you own that and have it insalled:
+
 <img width="305" alt="image" src="https://github.com/user-attachments/assets/df1ea489-d822-41ef-9864-195dbbb857bb">
 
 ## Weapons
