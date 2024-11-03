@@ -1,8 +1,8 @@
 You can right click to deal damage or healing to a selected token.
 
-[[images/right_click_damage.png|Right Click Damage]]
+<img width="606" alt="image" src="https://github.com/user-attachments/assets/59b675a4-f33b-422d-ae42-f3a8e99f6699">
 
-The Android in this situation is attacking the Giant Ape-Man. He hits for 4 damage. I can right click and select "Apply Damage" to the Ape-Man and it will be applied. You can see the Ape-Man's HP decreases by 4.
+Hatmer in this situation is attacking the Toad-Goyle. He hits for 14 damage. I have right clicked on the attack chat message and selected "Apply Damage" to the Toad-Goyle took 14 HP of damage. This was applied to the Toad-Goyle token's HP.
 
 
 
