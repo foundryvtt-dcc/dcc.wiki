@@ -34,10 +34,6 @@ Click **Add** to add a Melee Weapon. You can quick-edit it on the Equipment tab,
 
 This dialog looks intimidating, as it provides a lot of options to let you override regular values for specific weapons and custom character classes. But for most basic weapons and characters, you will not need to use this dialog, especially if you are dragging in items from the Compendium.
 
-<img width="527" alt="image" src="https://github.com/user-attachments/assets/71248e32-5f5b-4797-bc02-0f614741561c">
-
-You can configure a ton of stuff about weapons, but you can also leave most of it alone and let the system auto-configure things.
-
 The system currently has no ability to work with the level-up for characters, so as your character levels up, you will need to apply those bonuses manually.
 
 Thieves (or character sheets with Backstab enabled) are given an extra button next to their weapons for backstabs, which use the extra backstab damage if enabled and automatically roll a crit.
