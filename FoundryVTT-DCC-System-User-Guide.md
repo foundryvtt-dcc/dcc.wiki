@@ -1,5 +1,8 @@
 This is the documentation for the FoundryVTT Dungeon Crawl Classics (DCC) System. It has how-to information for using the system.
 
+## Reporting Bugs and Feature Requests
+[[Reporting Bugs]]
+
 ## Characters
 * [[Creating a Character]]
 * [[Importing a Character]]
