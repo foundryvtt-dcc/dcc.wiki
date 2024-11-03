@@ -1,6 +1,6 @@
-Dwarves work largely the same as the Warrior featured above, but you can add **Shield Bash** as a weapon with their **Mighty Deed** added in. On the item config, you need to uncheck **Inherit Action Die**. Then you can change the To Hit to a 1d14 instead of 1d20.
+The Dwarf tab lists what your shield bash action die will be, but you should create a weapon on the Equipment tab for it, and override the Action Die for that weapon.
 
-[[images/shield_bash.png|Shield Bash]]
+<img width="474" alt="image" src="https://github.com/user-attachments/assets/02e2e045-6833-4ca9-a37a-edff73c94b30">
 
 
 
