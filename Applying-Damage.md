@@ -8,6 +8,8 @@ Hatmer in this situation is attacking the Toad-Goyle. He hits for 14 damage. I h
 
 After choosing this option, the 13 damage was applied to the Toad-Goyle token's HP, and you can see a messaging confirming that in the chat.
 
+You can do the same thing after a cleric rolls Lay on Hands, but choose Apply Healing.
+
 
 
 
