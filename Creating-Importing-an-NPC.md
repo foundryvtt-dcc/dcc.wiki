@@ -13,6 +13,6 @@ Paste into the Import Actors window and hit Import Actor(s).
 
 To increase the crit range for an NPC, you can change their crit range on each attack. Giants, for example crit on 20-24.
 
-<img width="475" alt="image" src="https://github.com/user-attachments/assets/2915aa78-5aa3-4746-a230-5150da69c84a">
+<img width="478" alt="image" src="https://github.com/user-attachments/assets/ae0b9c2a-cbf3-435b-a533-04363ad06efa">
 
 Click on the pencil next to the attack, and then adjust the crit range.
