@@ -13,7 +13,6 @@ Paste into the Import Actors window and hit Import Actor(s).
 
 To increase the crit range for an NPC, you can change their crit range on each attack. Giants, for example crit on 20-24.
 
-[[images/npc_crit_range.png|NPC Crit Range]]
+<img width="475" alt="image" src="https://github.com/user-attachments/assets/2915aa78-5aa3-4746-a230-5150da69c84a">
 
-Open an NPC and click Config in the top bar. Uncheck **Inherit Crit Range**. Then, on each attack, change **Crit On** to the lowest number they crit on.
-
+Click on the pencil next to the attack, and then adjust the crit range.
