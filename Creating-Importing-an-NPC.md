@@ -7,7 +7,7 @@ Copy it out of the PDF just like this (**the period has to be included, it is a 
 
 Paste into the Import Actors window and hit Import Actor(s).
 
-[[images/imported_monster.png|Imported Monster]]
+<img width="528" alt="image" src="https://github.com/user-attachments/assets/247e5df1-30c2-4155-a82b-01afe094b93b">
 
 ## NPC Crit Range
 
