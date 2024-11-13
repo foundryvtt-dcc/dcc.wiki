@@ -18,7 +18,7 @@ If you want it to show the Spell data in the chat when rolled, add that to the d
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/32ab3565-9511-4910-b15e-a4000569bd4b">
 
 ## Copying the UUID value:
-<img width="715" alt="image" src="https://github.com/user-attachments/assets/138bc193-1d52-4de7-98ec-0824daf5dfb6">
+<img width="483" alt="image" src="https://github.com/user-attachments/assets/5967bf4f-aae6-49de-a091-9cecd2489dc2">
 
 ## Pasting in the UUID into the Result Table field of the Spell Config:
 
