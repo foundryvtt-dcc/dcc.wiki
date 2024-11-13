@@ -23,3 +23,7 @@ If you want it to show the Spell data in the chat when rolled, add that to the d
 ## Pasting in the UUID into the Result Table field of the Spell Config:
 
 <img width="487" alt="image" src="https://github.com/user-attachments/assets/38e78af5-4205-479a-9c17-eb22c86ed60b">
+
+## Spell data in the description of the Rollable Table that will appear in chat when spell is cast:
+<img width="356" alt="image" src="https://github.com/user-attachments/assets/b4927390-f7a3-4209-8ec8-f81223db9972">
+ 
