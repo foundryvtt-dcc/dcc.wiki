@@ -6,6 +6,7 @@ Here is a list of FoundryVTT modules that support DCC!
 * [DCC Quality of Life Improvements](https://github.com/tonyrobots/dcc-qol) **(No longer supported after DCC System v0.50.0)**
 * [Roll New Character Stats](https://foundryvtt.com/packages/roll-new-character-stats) (Roll a new DCC character inside FoundryVTT)
 * [Token Mold](https://github.com/BeardedGnome/token-mold/) (Rolls Hit Points for NPCs when tokens placed on map)
+* [Torch](https://github.com/League-of-Foundry-Developers/Torch) (Lets you have a switch on the token HUD to turn on/off light)
 * [DCC Crawl! Sheets](https://foundryvtt.com/packages/dcc-crawl-classes)
 * [MCC Sheets](https://foundryvtt.com/packages/mcc-classes)
 * [Hubris Sheets](https://foundryvtt.com/packages/dcc-hubris-classes)
