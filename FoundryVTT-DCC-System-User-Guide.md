@@ -14,8 +14,6 @@ This is the documentation for the FoundryVTT Dungeon Crawl Classics (DCC) System
 * [[Thief]]
 * [[Wizard]]
 * [[Infravision and Torches]]
-## Equipment
-* [[Creating Items]]
 ## Spells
 * [[Creating a Spell]]
 * [[Creating Spell Tables]]
