@@ -28,7 +28,7 @@ This is the documentation for the FoundryVTT Dungeon Crawl Classics (DCC) System
 ## Combat
 * [[Applying Damage]]
 * [[Modifying Rolls or using Spellburn with Ctrl/Command Click]]
-* [[Creating A Custom Critical Hit Table]]
+* [[Custom-Critical-Hit-Table]]
 ## Usage
 * [[System Settings]]
 * [[Save Time - Get the Core Book Module]]
