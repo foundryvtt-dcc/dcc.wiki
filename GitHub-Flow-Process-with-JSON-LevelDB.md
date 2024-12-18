@@ -17,3 +17,6 @@
 15) Quit FoundryVTT
 16) Run `npm run tojson` from this module folder to update the JSON of the Adventure
 17) Commit and push changes to GitHub
+
+
+The Release process that creates GitHub Releases runs `todb` before packaging the release.
