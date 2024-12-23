@@ -1,6 +1,6 @@
 You need to create two things for a rollable spell to work.
 
-1) You need to create an "Item" for the spell of type "Spell".
+1) You need to create an "Item" of type "Spell".
 
 2) You need to create a Rollable Table for the spell results.
 
