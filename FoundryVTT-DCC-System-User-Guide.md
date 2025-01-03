@@ -9,7 +9,6 @@ This is the documentation for the FoundryVTT Dungeon Crawl Classics (DCC) System
 * [[Advanced Character Settings]]
 * [[Mighty Deeds]]
 * [[Cleric]]
-* [[Dwarf]]
 * [[Halfling]]
 * [[Thief]]
 * [[Wizard]]
@@ -29,6 +28,7 @@ This is the documentation for the FoundryVTT Dungeon Crawl Classics (DCC) System
 * [[Applying Damage]]
 * [[Modifying Rolls or using Spellburn with Ctrl/Command Click]]
 * [[Custom Critical Hit Table]]
+* [[NPC/Monster Fumbles]]
 ## Usage
 * [[System Settings]]
 * [[Save Time - Get the Core Book Module]]
