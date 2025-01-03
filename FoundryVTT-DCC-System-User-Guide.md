@@ -28,7 +28,7 @@ This is the documentation for the FoundryVTT Dungeon Crawl Classics (DCC) System
 * [[Applying Damage]]
 * [[Modifying Rolls or using Spellburn with Ctrl/Command Click]]
 * [[Custom Critical Hit Table]]
-* [[NPC/Monster Fumbles]]
+* [[NPC and Monster Fumbles]]
 ## Usage
 * [[System Settings]]
 * [[Save Time - Get the Core Book Module]]
