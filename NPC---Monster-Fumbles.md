@@ -1,11 +1,11 @@
 [Goodman Games Yearbook #8](https://www.drivethrurpg.com/en/product/336438/goodman-games-yearbook-8-the-year-that-shall-not-be-named?affiliate_id=64555) has rules for Monster Fumbles.
 
-If you have the DCC Core Book installed, it will automatically enable using these rules.
+If you have the DCC Core Book installed, it includes these rules and enables them automatically.
 
-You can disable them via the Core Book setting "Register NPC Fumble Tables".
+You can disable them via the DCC Core Book setting "Register NPC Fumble Tables".
 
 Note that since the system is unaware of the target's Luck modifier, it always rolls 1d10 for monster fumbles when Fumble automation is enabled.
 
-If you wish to run Rules-as-Written, where a different fumble die is rolled if the target is a PC and they have a Luck modifier other than zero, you can click on the fumble table, adjust the formula, and roll manually. The formula moves up or down the dice chain one die for each Luck modifier step (so PCs with +3 Luck would cause the NPC/Monster to roll 1d16 on the fumble table rather than 1d10).
+If you wish to run Rules-as-Written, where a different fumble die is rolled if the target is a PC and they have a Luck modifier other than zero, you can click on the fumble table, adjust the formula, and roll manually. RAW, the formula moves up or down the dice chain one die for each Luck modifier step (so PCs with +3 Luck would cause the NPC/Monster to roll 1d16 on the fumble table rather than 1d10).
 
 The system does not currently implement the Elemental Crit table.
