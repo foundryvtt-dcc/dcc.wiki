@@ -7,6 +7,7 @@ You need to create two things for a rollable spell to work.
 You then link the Rollable Table's UUID to the Item so the spell knows what to roll.
 
 To get the Rolltable Table's UUID, click on the little book icon right after the table's name in the RollTable's titlebar.
+Note that in versions pre v0.50.12, you'll need to edit the pasted-in-UUID to be only the UUID, and not include "RollTable.".
 
 If you want it to show the Spell data in the chat when rolled, add that to the description at the top of the Rollable Table.
 
