@@ -13,7 +13,8 @@ This is the documentation for the FoundryVTT Dungeon Crawl Classics (DCC) System
 * [[Halfling]]
 * [[Thief]]
 * [[Wizard]]
-* [[Infravision and Torches]]
+* [[Level Up]]
+
 ## Spells
 * [[Creating a Spell]]
 * [[Creating Spell Tables]]
