@@ -5,6 +5,7 @@ This is the documentation for the FoundryVTT Dungeon Crawl Classics (DCC) System
 
 ## Characters
 * [[Creating a Character]]
+* [[Saving Throws]]
 * [[Importing a Character]]
 * [[Advanced Character Settings]]
 * [[Mighty Deeds]]
