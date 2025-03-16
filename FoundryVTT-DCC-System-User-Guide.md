@@ -10,6 +10,7 @@ This is the documentation for the FoundryVTT Dungeon Crawl Classics (DCC) System
 * [[Advanced Character Settings]]
 * [[Mighty Deeds]]
 * [[Cleric]]
+* [[Dwarf]]
 * [[Halfling]]
 * [[Thief]]
 * [[Wizard]]
