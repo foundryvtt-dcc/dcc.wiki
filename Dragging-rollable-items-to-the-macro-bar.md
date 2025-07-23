@@ -1,3 +1,1 @@
-Any rollable item can be dragged to the macro bar to be rolled as a macro: 
-
-![Dragging a rollable item to the macro bar](images/macros.gif)
+This document has moved to [Dragging Rollable Items to the Macro Bar](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/Dragging-rollable-items-to-the-macro-bar/).

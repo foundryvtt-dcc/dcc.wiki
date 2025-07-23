@@ -1,1 +1,1 @@
-The best place to report bugs with the DCC system is here: https://github.com/foundryvtt-dcc/dcc/issues
+This document has moved to [Reporting Bugs](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/Reporting-Bugs/).
