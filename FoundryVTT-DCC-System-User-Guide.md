@@ -1,1 +1,1 @@
-This document has moved to [FoundryVTT DCC System User Guide](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/FoundryVTT-DCC-System-User-Guide/).
+This document has moved to [FoundryVTT DCC System User Guide](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/).
