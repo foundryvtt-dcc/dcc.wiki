@@ -1,1 +1,1 @@
-This document has moved to [GitHub Flow Process with JSON LevelDB](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/GitHub-Flow-Process-with-JSON-LevelDB/).
+This document has moved to [docs/dev/PACKS.md](https://github.com/foundryvtt-dcc/dcc/blob/main/docs/dev/PACKS.md) in the dcc repository.

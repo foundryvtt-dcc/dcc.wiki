@@ -1,1 +1,1 @@
-This document has moved to [Creating a Re‐usable Spell](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/Creating-a-Re%E2%80%90usable-Spell/).
+This page has been merged into [Creating a Spell](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/Creating-a-Spell/) in the DCC user guide.

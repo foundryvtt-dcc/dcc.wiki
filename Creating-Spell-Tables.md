@@ -1,1 +1,1 @@
-This document has moved to [Creating Spell Tables](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/Creating-Spell-Tables/).
+This page has been merged into [Creating a Spell — Create the Rollable Table](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/Creating-a-Spell/#step-2-create-the-rollable-table) in the DCC user guide.

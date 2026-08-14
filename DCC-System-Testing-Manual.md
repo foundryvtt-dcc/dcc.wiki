@@ -1,1 +1,1 @@
-This document has moved to [DCC System Testing Manual](https://foundryvtt-dungeon-crawl-classics-user-guide.readthedocs.io/en/latest/DCC-System-Testing-Manual/).
+This document has moved to [docs/dev/TESTING.md](https://github.com/foundryvtt-dcc/dcc/blob/main/docs/dev/TESTING.md) in the dcc repository.
